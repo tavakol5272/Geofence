@@ -7,3 +7,7 @@ appspec.json
 app-configuration.json
 data/auxiliary/
 tests/testthat/test_RFunction.R
+# backward compatibility
+co-pilot-sdk.R
+# workflow files cannot be pushed by the sync, so they are updated by hand
+.github/workflows/
