@@ -1,3 +1,5 @@
+name: Template Synchronization
+
 on:
   schedule:
     # At 00:00 on Thursday.
@@ -19,4 +21,4 @@ jobs:
       - name: actions-template-sync
         uses: AndreasAugustin/actions-template-sync@v2
         with:
-          source_repo_path: movestore/Template_R_Function_App
+          source_repo_path: movestore/Template_R_Shiny_App
